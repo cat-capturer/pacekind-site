@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pacekind — 隐私政策与技术支持</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f3f7fd;
+      --card: rgba(255, 255, 255, 0.86);
+      --border: rgba(52, 120, 246, 0.14);
+      --ink: #171a21;
+      --muted: #5f687a;
+      --blue: #3478f6;
+      --blue-soft: rgba(52, 120, 246, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1424;
+        --card: rgba(23, 39, 55, 0.78);
+        --border: rgba(118, 185, 255, 0.18);
+        --ink: #f0f6ff;
+        --muted: #9eb0c8;
+        --blue: #76b9ff;
+        --blue-soft: rgba(118, 185, 255, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at 85% 10%, rgba(96, 156, 246, 0.18), transparent 45%), var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    main {
+      width: 100%;
+      max-width: 620px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 40px 32px;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 18px 48px rgba(14, 37, 73, 0.08);
+      text-align: center;
+    }
+    .icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, #ffffff 0%, #f5f8ff 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(14, 37, 73, 0.10);
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 10px; font-size: 30px; letter-spacing: -0.02em; }
+    p.lead { margin: 0 auto 28px; max-width: 440px; color: var(--muted); font-size: 16px; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-weight: 600;
+      transition: transform 0.15s ease;
+    }
+    a.btn:hover { transform: translateY(-1px); }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="icon" aria-hidden="true">
+      <svg width="52" height="52" viewBox="0 0 100 100" fill="none">
+        <path d="M20.5 72.5 L38.5 31 Q40 27.5 41.6 31 L51.6 54.3" stroke="#9EC4FF" stroke-width="10.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42.5 72.5 L59.2 44.5 Q61 41.5 62.8 44.5 L79.5 72.5" stroke="#2F72F2" stroke-width="10.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="61" cy="25.5" r="6.1" fill="#3478F6"/>
+      </svg>
+    </div>
+    <h1>Pacekind</h1>
+    <p class="lead">陪伴日常睡眠、心率、活动圆环与训练节奏的轻量健康应用，支持 iPhone 与 Apple Watch。</p>
+    <div class="links">
+      <a class="btn" href="./privacy.html">隐私政策</a>
+      <a class="btn" href="./support.html">技术支持与联系我们</a>
+    </div>
+    <footer>© 2026 Pacekind</footer>
+  </main>
+</body>
+</html>
